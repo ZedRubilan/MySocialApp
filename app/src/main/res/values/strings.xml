@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MySocialApp</string>
+
+    <string name="default_username">Имя пользователя</string>
+    <string name="default_bio">Расскажите о себе...</string>
+
+</resources>
